@@ -1,0 +1,2 @@
+# SIGED-certificado-secundaria-autenticacion-GASC050820HJCRGSA3
+GASC050820HJCRGSA3
